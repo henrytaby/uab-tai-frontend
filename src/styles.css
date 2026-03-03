@@ -1,0 +1,9 @@
+/* Importaciones maestras de TailwindCSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Añadiendo la tipografía cargada en index.html */
+body {
+  font-family: 'Inter', sans-serif;
+}
